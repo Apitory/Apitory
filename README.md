@@ -26,6 +26,14 @@ The same extractor prefilled with a six-trade home-services pack and a 200-place
 The same extractor prefilled with a five-term dental pack and a 200-place cap — complete practice lists for a city or region, contacts included.
 `$0.004 / place · $0.10 / lead with a contact found`
 
+**[Google Maps Lead Extractor for Spain](https://apify.com/apitory/leads-negocios-google-maps)**
+The same extractor prefilled with a Spanish-language pack for Madrid, Barcelona and Valencia — plumbers, electricians, renovation companies, dental clinics, mechanics, restaurants and more, with contact discovery on Spanish `/contacto` pages.
+`$0.004 / place · $0.10 / lead with a contact found`
+
+**[Google Maps Real Estate Leads](https://apify.com/apitory/google-maps-real-estate-leads)**
+The same extractor prefilled with a Dallas–Fort Worth pack — agencies, brokerages and property management companies, office-level records with contacts. The metro is swappable.
+`$0.004 / place · $0.10 / lead with a contact found`
+
 ### 💼 Jobs data
 
 **[Career Site Jobs — Live ATS API](https://apify.com/apitory/career-site-jobs-live)**
@@ -34,6 +42,14 @@ Live job listings pulled directly from company career sites — Greenhouse, Ashb
 
 **[Greenhouse Jobs — Live API](https://apify.com/apitory/greenhouse-jobs-live-api)**
 The Greenhouse-only edition, with a starter pack of 150 verified boards (14,001 open jobs at last verification). Run it with no input to pull the whole pack.
+`$0.003 / job`
+
+**[Ashby Jobs — Live API](https://apify.com/apitory/ashby-jobs-live-api)**
+The Ashby-only edition, with a starter pack of 140 verified boards (6,961 open jobs at last verification) — the ATS where AI labs and funded tech startups hire.
+`$0.003 / job`
+
+**[AI Startup Jobs — Live Pack](https://apify.com/apitory/ai-startup-jobs-live)**
+A curated cross-ATS pack of 128 AI companies (9,454 open jobs at last verification) — frontier labs, AI infrastructure, applied-AI startups and AI biotech — pulled live from their own boards on Greenhouse, Ashby and Workable.
 `$0.003 / job`
 
 ### 🏢 Company data
@@ -46,6 +62,10 @@ Complete UK register records — company profile plus officers plus persons with
 
 **[Telegram Channel Scraper](https://apify.com/apitory/telegram-channel-scraper)**
 Full public channel history through Telegram's no-login web preview — no account, no session strings. Unservable channels come back as explicit status items, never a silent empty dataset.
+`$0.0015 / post · status items free`
+
+**[Telegram News Monitor](https://apify.com/apitory/telegram-news-monitor)**
+The same engine preconfigured for news monitoring: a verified pack of 10 actively-posting public news channels, framed for scheduled runs — pull what changed since yesterday, on a schedule.
 `$0.0015 / post · status items free`
 
 ## How pricing works
