@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" width="120" alt="Apitory"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="logo-wide-dark.png"><source media="(prefers-color-scheme: light)" srcset="logo-wide-light.png"><img src="logo-wide-dark.png" width="520" alt="Apitory"></picture></p>
 
 # Apitory
 
