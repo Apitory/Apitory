@@ -54,6 +54,10 @@ The Ashby-only edition, with a starter pack of 140 verified boards (6,961 open j
 A curated cross-ATS pack of 128 AI companies (9,454 open jobs at last verification) — frontier labs, AI infrastructure, applied-AI startups and AI biotech — pulled live from their own boards on Greenhouse, Ashby and Workable.
 `$0.003 / job`
 
+**[LinkedIn Jobs — Live API](https://apify.com/apitory/linkedin-jobs-live-api)**
+Live LinkedIn job postings pulled at run time from the public guest jobs route — no login, no stale index. Honest status items instead of silent empty datasets; Easy Apply vs offsite apply method read from LinkedIn's own markers.
+`$0.001 / job`
+
 ### 🏢 Company data
 
 **[UK Companies House — Full Records](https://apify.com/apitory/uk-companies-house)**
