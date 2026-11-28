@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="120" alt="Apitory"></p>
+
 # Apitory
 
 **Clean business data, pulled live at run time — data APIs and Apify Actors, pay per use.**
