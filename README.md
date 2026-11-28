@@ -68,6 +68,10 @@ A daily feed of newly incorporated UK companies — monitoring mode on by defaul
 KYB / company verification for UK companies, live from the official Companies House register: paste company numbers, get profile + officers + persons with significant control (beneficial owners) and filing flags — the complete register record per company.
 `$1.00 / 1,000 full records`
 
+**[UK Companies by SIC Code — Industry Finder (Live)](https://apify.com/apitory/uk-companies-by-sic)**
+Find UK companies by SIC industry code, pulled live from the official Companies House register: full company records with officers + PSC for market mapping and B2B lead building. Slice any industry by SIC code.
+`$1.00 / 1,000 full records`
+
 ### 💬 Social data
 
 **[Telegram Channel Scraper](https://apify.com/apitory/telegram-channel-scraper)**
