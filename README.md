@@ -58,6 +58,10 @@ A curated cross-ATS pack of 128 AI companies (9,454 open jobs at last verificati
 Complete UK register records — company profile plus officers plus persons with significant control — fetched live from the official Companies House API.
 `$1.00 / 1,000 full records`
 
+**[UK New Companies Feed — New Incorporations (Live)](https://apify.com/apitory/uk-new-companies-feed)**
+A daily feed of newly incorporated UK companies — monitoring mode on by default, so each run returns only companies you haven't seen before, with a built-in webhook alert for new registrations in your SIC codes.
+`$1.00 / 1,000 full records`
+
 ### 💬 Social data
 
 **[Telegram Channel Scraper](https://apify.com/apitory/telegram-channel-scraper)**
