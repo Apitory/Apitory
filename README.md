@@ -62,6 +62,10 @@ Complete UK register records — company profile plus officers plus persons with
 A daily feed of newly incorporated UK companies — monitoring mode on by default, so each run returns only companies you haven't seen before, with a built-in webhook alert for new registrations in your SIC codes.
 `$1.00 / 1,000 full records`
 
+**[UK Company KYB Check — Officers + PSC (Live)](https://apify.com/apitory/uk-company-kyb-check)**
+KYB / company verification for UK companies, live from the official Companies House register: paste company numbers, get profile + officers + persons with significant control (beneficial owners) and filing flags — the complete register record per company.
+`$1.00 / 1,000 full records`
+
 ### 💬 Social data
 
 **[Telegram Channel Scraper](https://apify.com/apitory/telegram-channel-scraper)**
