@@ -30,6 +30,7 @@ The same extractor prefilled with a five-term dental pack and a 200-place cap �
 
 **[Google Maps Lead Extractor for Spain](https://apify.com/apitory/leads-negocios-google-maps)**
 The same extractor prefilled with a Spanish-language pack for Madrid, Barcelona and Valencia — plumbers, electricians, renovation companies, dental clinics, mechanics, restaurants and more, with contact discovery on Spanish `/contacto` pages.
+`$0.004 / place · $0.10 / lead with a contact found`
 
 **[Google Maps Business Contacts for Germany](https://apify.com/apitory/firmen-kontakte-google-maps)**
 German local-business leads: a prefilled eight-term German trade pack across Berlin, Munich and Hamburg, with German proxy routing and contact discovery on /kontakt and Impressum pages.
