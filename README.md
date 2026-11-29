@@ -44,6 +44,10 @@ The same extractor prefilled with a Dallas–Fort Worth pack — agencies, broke
 The same extractor prefilled with an eight-term cuisine pack across US cities — sushi, Italian, Mexican, pizza, Thai, BBQ and seafood restaurants — with public emails and phones from each restaurant's own website.
 `$0.004 / place · $0.10 / lead with a contact found`
 
+**[Google Maps Law Firm Leads](https://apify.com/apitory/google-maps-law-firm-leads)**
+The same extractor prefilled with an eight-term practice-area pack across US cities — personal injury, divorce, criminal defense, immigration, family law and more — with public emails and phones from each firm's own website.
+`$0.004 / place · $0.10 / lead with a contact found`
+
 ### 💼 Jobs data
 
 **[Career Site Jobs — Live ATS API](https://apify.com/apitory/career-site-jobs-live)**
