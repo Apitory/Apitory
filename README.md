@@ -66,6 +66,10 @@ A curated cross-ATS pack of 128 AI companies (9,454 open jobs at last verificati
 Live LinkedIn job postings pulled at run time from the public guest jobs route — no login, no stale index. Honest status items instead of silent empty datasets; Easy Apply vs offsite apply method read from LinkedIn's own markers.
 `$0.001 / job`
 
+**[Remote Tech Jobs — Live Pack](https://apify.com/apitory/remote-tech-jobs-live)**
+Live remote tech jobs from 142 remote-first company boards (3,572 feed-declared remote roles at last verification) — Greenhouse and Ashby, location filter preset to Remote; diff daily runs to spot new and closed remote roles.
+`$0.003 / job`
+
 ### 🏢 Company data
 
 **[UK Companies House — Full Records](https://apify.com/apitory/uk-companies-house)**
