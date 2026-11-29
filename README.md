@@ -98,6 +98,10 @@ Full public channel history through Telegram's no-login web preview — no accou
 The same engine preconfigured for news monitoring: a verified pack of 10 actively-posting public news channels, framed for scheduled runs — pull what changed since yesterday, on a schedule.
 `$0.0015 / post · status items free`
 
+**[Telegram Crypto Channel Scraper](https://apify.com/apitory/telegram-crypto-channel-scraper)**
+The same engine preconfigured for crypto monitoring: a verified pack of 10 actively-posting public crypto news, exchange-announcement and on-chain-signal channels, framed for scheduled runs — pull what changed since yesterday, on a schedule.
+`$0.0015 / post · status items free`
+
 ## How pricing works
 
 Every Actor is **pay per result**: a minimal start fee ($0.00005) plus a per-record or per-event price, charged only for what is actually delivered. No subscription, no monthly minimum. The details differ by Actor and are on each Store listing — the pattern does not:
