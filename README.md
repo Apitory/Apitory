@@ -40,6 +40,10 @@ German local-business leads: a prefilled eight-term German trade pack across Ber
 The same extractor prefilled with a Dallas–Fort Worth pack — agencies, brokerages and property management companies, office-level records with contacts. The metro is swappable.
 `$0.004 / place · $0.10 / lead with a contact found`
 
+**[Google Maps Restaurant & Hospitality Leads](https://apify.com/apitory/google-maps-restaurant-leads)**
+The same extractor prefilled with an eight-term cuisine pack across US cities — sushi, Italian, Mexican, pizza, Thai, BBQ and seafood restaurants — with public emails and phones from each restaurant's own website.
+`$0.004 / place · $0.10 / lead with a contact found`
+
 ### 💼 Jobs data
 
 **[Career Site Jobs — Live ATS API](https://apify.com/apitory/career-site-jobs-live)**
