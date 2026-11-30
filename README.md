@@ -74,6 +74,10 @@ Live LinkedIn job postings pulled at run time from the public guest jobs route �
 Live remote tech jobs from 142 remote-first company boards (3,572 feed-declared remote roles at last verification) — Greenhouse and Ashby, location filter preset to Remote; diff daily runs to spot new and closed remote roles.
 `$0.003 / job`
 
+**[Healthcare Jobs — Live Pack](https://apify.com/apitory/healthcare-jobs-live)**
+Live healthcare jobs from 60 healthcare and health-tech company boards (2,571 open jobs at last verification) — Greenhouse, Ashby, Lever and SmartRecruiters, pulled live from their own boards; hospitals are not in the pack, digital health and health-tech companies are.
+`$0.003 / job`
+
 ### 🏢 Company data
 
 **[UK Companies House — Full Records](https://apify.com/apitory/uk-companies-house)**
