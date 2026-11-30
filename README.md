@@ -48,6 +48,10 @@ The same extractor prefilled with an eight-term cuisine pack across US cities �
 The same extractor prefilled with an eight-term practice-area pack across US cities — personal injury, divorce, criminal defense, immigration, family law and more — with public emails and phones from each firm's own website.
 `$0.004 / place · $0.10 / lead with a contact found`
 
+**[Google Maps Coffee Shop Leads](https://apify.com/apitory/google-maps-coffee-shop-leads)**
+The same extractor prefilled with an eight-term café pack across US cities — coffee shops, cafés, roasters, espresso bars and specialty coffee — with public emails and phones from each shop's own website.
+`$0.004 / place · $0.10 / lead with a contact found`
+
 ### 💼 Jobs data
 
 **[Career Site Jobs — Live ATS API](https://apify.com/apitory/career-site-jobs-live)**
