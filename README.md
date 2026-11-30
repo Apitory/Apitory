@@ -78,6 +78,10 @@ Live remote tech jobs from 142 remote-first company boards (3,572 feed-declared 
 Live healthcare jobs from 60 healthcare and health-tech company boards (2,571 open jobs at last verification) — Greenhouse, Ashby, Lever and SmartRecruiters, pulled live from their own boards; hospitals are not in the pack, digital health and health-tech companies are.
 `$0.003 / job`
 
+**[Fintech Jobs — Live Pack](https://apify.com/apitory/fintech-jobs-live)**
+Live fintech and crypto jobs from 64 fintech company boards (6,406 open jobs at last verification) — Greenhouse, Ashby, Lever, SmartRecruiters and Workable, pulled live from their own boards; Stripe, Coinbase, Binance and Monzo in the pack.
+`$0.003 / job`
+
 ### 🏢 Company data
 
 **[UK Companies House — Full Records](https://apify.com/apitory/uk-companies-house)**
