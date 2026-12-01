@@ -52,6 +52,10 @@ The same extractor prefilled with an eight-term practice-area pack across US cit
 The same extractor prefilled with an eight-term café pack across US cities — coffee shops, cafés, roasters, espresso bars and specialty coffee — with public emails and phones from each shop's own website.
 `$0.004 / place · $0.10 / lead with a contact found`
 
+**[Google Maps Gym Leads](https://apify.com/apitory/google-maps-gym-leads)**
+The same extractor prefilled with an eight-term fitness pack across US cities — gyms, fitness centers, yoga/pilates studios, CrossFit boxes and boxing gyms — with public emails and phones from each gym's own website.
+`$0.004 / place · $0.10 / lead with a contact found`
+
 ### 💼 Jobs data
 
 **[Career Site Jobs — Live ATS API](https://apify.com/apitory/career-site-jobs-live)**
