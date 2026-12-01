@@ -60,6 +60,10 @@ The same extractor prefilled with an eight-term fitness pack across US cities �
 The same extractor prefilled with an eight-term salon pack across US cities — hair salons, barber shops, nail salons and beauty salons — with public emails and phones from each salon's own website.
 `$0.004 / place · $0.10 / lead with a contact found`
 
+**[Google Maps Auto Repair Leads](https://apify.com/apitory/google-maps-auto-repair-leads)**
+The same extractor prefilled with an eight-term auto repair pack across US cities — auto repair shops, car repair garages, auto body shops and mechanics — with public emails and phones from each shop's own website.
+`$0.004 / place · $0.10 / lead with a contact found`
+
 ### 💼 Jobs data
 
 **[Career Site Jobs — Live ATS API](https://apify.com/apitory/career-site-jobs-live)**
