@@ -64,6 +64,10 @@ The same extractor prefilled with an eight-term salon pack across US cities — 
 The same extractor prefilled with an eight-term auto repair pack across US cities — auto repair shops, car repair garages, auto body shops and mechanics — with public emails and phones from each shop's own website.
 `$0.004 / place · $0.10 / lead with a contact found`
 
+**[Google Maps Vet Leads](https://apify.com/apitory/google-maps-vet-leads)**
+The same extractor prefilled with an eight-term vet pack across US cities — veterinarians, vet clinics, animal hospitals and pet vets — with public emails and phones from each clinic's own website.
+`$0.004 / place · $0.10 / lead with a contact found`
+
 ### 💼 Jobs data
 
 **[Career Site Jobs — Live ATS API](https://apify.com/apitory/career-site-jobs-live)**
