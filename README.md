@@ -72,6 +72,10 @@ The same extractor prefilled with an eight-term vet pack across US cities — ve
 The same extractor prefilled with an eight-term hotel pack across US cities — hotels, motels, boutique hotels and inns — with public emails and phones from each hotel's own website.
 `$0.004 / place · $0.10 / lead with a contact found`
 
+**[Google Maps France Leads](https://apify.com/apitory/google-maps-france-leads)**
+The same extractor prefilled with an eight-term French trade pack across 8 French cities — dentists, plumbers, electricians, restaurants, hair salons, garages, physios and bakeries — with public emails and phones from each business's own website.
+`$0.004 / place · $0.10 / lead with a contact found`
+
 ### 💼 Jobs data
 
 **[Career Site Jobs — Live ATS API](https://apify.com/apitory/career-site-jobs-live)**
