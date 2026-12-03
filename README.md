@@ -80,6 +80,10 @@ The same extractor prefilled with an eight-term French trade pack across 8 Frenc
 The same extractor prefilled with an eight-term Italian trade pack across 8 Italian cities — dentists, plumbers, electricians, restaurants, hair salons, garages, physios and bakeries — with public emails and phones from each business's own website.
 `$0.004 / place · $0.10 / lead with a contact found`
 
+**[Google Maps No-Website Leads](https://apify.com/apitory/google-maps-no-website-leads)**
+The same extractor prefilled with an eight-term US trade pack across 8 US cities — plumbers, electricians, roofers, landscapers, pest control, cleaners, movers and handymen — keeping ONLY businesses with no website listed: prospects for web design agencies.
+`$0.004 / place · $0.10 / lead with a contact found`
+
 ### 💼 Jobs data
 
 **[Career Site Jobs — Live ATS API](https://apify.com/apitory/career-site-jobs-live)**
