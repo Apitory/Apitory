@@ -118,6 +118,10 @@ Live healthcare jobs from 60 healthcare and health-tech company boards (2,571 op
 Live fintech and crypto jobs from 64 fintech company boards (6,406 open jobs at last verification) — Greenhouse, Ashby, Lever, SmartRecruiters and Workable, pulled live from their own boards; Stripe, Coinbase, Binance and Monzo in the pack.
 `$0.003 / job`
 
+**[Climate Jobs — Live Pack](https://apify.com/apitory/climate-jobs-live)**
+Live climate and clean-energy jobs from 26 climate company boards (1,387 open jobs at last verification) — Greenhouse, Ashby and Lever, pulled live from their own boards; Lucid, Form Energy, ChargePoint, Oklo and Arcadia in the pack.
+`$0.003 / job`
+
 ### 🏢 Company data
 
 **[UK Companies House — Full Records](https://apify.com/apitory/uk-companies-house)**
