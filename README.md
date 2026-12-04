@@ -4,7 +4,7 @@
 
 **Clean business data, pulled live at run time — data APIs and Apify Actors, pay per use.**
 
-🌐 **Website:** [apitory.com](https://apitory.com) · 🛒 **Apify Store:** [apify.com/apitory](https://apify.com/apitory) · ✉️ **Support:** apitoryhq@gmail.com
+🌐 **Website:** [apitory.com](https://apitory.com) · 🛒 **Apify Store:** [apify.com/apitory](https://apify.com/apitory) · ✉️ **Support:** support@apitory.com
 
 ---
 
@@ -169,4 +169,4 @@ Every Actor is **pay per result**: a minimal start fee ($0.00005) plus a per-rec
 
 ## Support
 
-Questions, requests, or a data shape you need and don't see here: **apitoryhq@gmail.com**.
+Questions, requests, or a data shape you need and don't see here: **support@apitory.com**.
