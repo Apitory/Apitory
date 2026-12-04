@@ -158,6 +158,10 @@ The same engine preconfigured for crypto monitoring: a verified pack of 10 activ
 Bluesky profiles, posts, followers and search results live from the official public API — no login needed. Six modes in one Actor; post search is currently refused from Apify's network and returns an honest status item instead. Status items are always free.
 `$0.001 / record`
 
+**[Bluesky Lists Export — Members & Starter Packs](https://apify.com/apitory/bluesky-lists-export)**
+Export every member of any Bluesky list or starter pack live from the official public API — no login, no scraping. Paste a list or starter-pack URL and get structured member records: handle, display name, bio, avatar and profile URL.
+`$0.001 / record`
+
 ## How pricing works
 
 Every Actor is **pay per result**: a minimal start fee ($0.00005) plus a per-record or per-event price, charged only for what is actually delivered. No subscription, no monthly minimum. The details differ by Actor and are on each Store listing — the pattern does not:
