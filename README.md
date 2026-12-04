@@ -4,7 +4,7 @@
 
 **Clean business data, pulled live at run time — data APIs and Apify Actors, pay per use.**
 
-🌐 **Website:** [apitory.com](https://apitory.com) · 🛒 **Apify Store:** [apify.com/apitory](https://apify.com/apitory) · ✉️ **Support:** support@apitory.com
+🌐 **Website:** [apitory.com](https://apitory.com) · 🛒 **Apify Store:** [apify.com/apitory](https://apify.com/apitory) · 𝕏 **X:** [x.com/apitoryhq](https://x.com/apitoryhq) · 📸 **Instagram:** [instagram.com/apitoryhq](https://www.instagram.com/apitoryhq) · 🧵 **Threads:** [threads.com/@apitoryhq](https://www.threads.com/@apitoryhq) · 💼 **LinkedIn:** [linkedin.com/company/apitory](https://www.linkedin.com/company/apitory/) · ✉️ **Support:** support@apitory.com
 
 ---
 
