@@ -170,6 +170,10 @@ Export who liked and reposted any Bluesky post live from the official public API
 Export every post from any Substack publication live from its public RSS feed — no login, no scraping. Paste a publication URL and get structured post records: title, date, author, excerpt, full text and word count.
 `$0.001 / record`
 
+**[Substack Leaderboard Export — Top Publications by Category](https://apify.com/apitory/substack-leaderboard-export)**
+Export the ranked publications from any Substack category leaderboard — rank, name, URL, description and subscriber bands, live from Substack's own API. No login needed.
+`$0.001 / record`
+
 ## How pricing works
 
 Every Actor is **pay per result**: a minimal start fee ($0.00005) plus a per-record or per-event price, charged only for what is actually delivered. No subscription, no monthly minimum. The details differ by Actor and are on each Store listing — the pattern does not:
