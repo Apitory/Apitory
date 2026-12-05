@@ -174,6 +174,10 @@ Export every post from any Substack publication live from its public RSS feed �
 Export the ranked publications from any Substack category leaderboard — rank, name, URL, description and subscriber bands, live from Substack's own API. No login needed.
 `$0.001 / record`
 
+**[Telegram Tech Channel Scraper — Tech & AI News](https://apify.com/apitory/telegram-tech-channel-scraper)**
+Monitor Telegram tech & AI channels on a schedule: a verified pack of 10 actively-posting tech news, security-wire, dev and AI-news channels via the no-login web preview — pull what changed since yesterday, on a schedule.
+`$0.0015 / post · status items free`
+
 ## How pricing works
 
 Every Actor is **pay per result**: a minimal start fee ($0.00005) plus a per-record or per-event price, charged only for what is actually delivered. No subscription, no monthly minimum. The details differ by Actor and are on each Store listing — the pattern does not:
