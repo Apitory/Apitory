@@ -178,6 +178,10 @@ Export the ranked publications from any Substack category leaderboard — rank, 
 Monitor Telegram tech & AI channels on a schedule: a verified pack of 10 actively-posting tech news, security-wire, dev and AI-news channels via the no-login web preview — pull what changed since yesterday, on a schedule.
 `$0.0015 / post · status items free`
 
+**[Telegram Finance Channel Scraper — Markets & Investing News](https://apify.com/apitory/telegram-finance-channel-scraper)**
+Monitor Telegram finance & markets channels on a schedule: a verified pack of 10 actively-posting market-news, bonds, broker-recap and investing channels via the no-login web preview — pull what changed since yesterday, on a schedule.
+`$0.0015 / post · status items free`
+
 ## How pricing works
 
 Every Actor is **pay per result**: a minimal start fee ($0.00005) plus a per-record or per-event price, charged only for what is actually delivered. No subscription, no monthly minimum. The details differ by Actor and are on each Store listing — the pattern does not:
