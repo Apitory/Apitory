@@ -28,7 +28,7 @@ Flat per organization, no per-seat pricing. **30-day free trial**, no card up fr
 
 - **Single app** — $49/month ($490/year)
 - **Pick any 3** — $99/month ($990/year)
-- **All apps** — $149/month ($1,490/year), future apps included, price held
+- **All apps** — $199/month ($1,990/year), future apps included, price held
 
 PathGuard is free, forever. Billing is on [apitory.com](https://apitory.com); the Marketplace listing is the free front door.
 
