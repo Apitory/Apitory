@@ -22,13 +22,13 @@ Nine more apps are in Marketplace review right now.
 | [ForkRadar](https://apitory.com/apps/forkradar) | Every fork measured against upstream, both directions — sync included. |
 | [SkipLedger](https://apitory.com/apps/skipledger) | Skipped tests tracked weekly — how long each has been skipped and which are long overdue. |
 
-## Pricing, stated up front
+## Founding pricing, stated up front
 
-Flat per organization, no per-seat pricing. **30-day free trial**, no card up front.
+Flat per organization, no per-seat pricing, locked for as long as you stay. **30-day free trial**, no card up front.
 
 - **Single app** — $49/month ($490/year)
 - **Pick any 3** — $99/month ($990/year)
-- **All apps** — $199/month ($1,990/year), future apps included, price held
+- **All apps** — $199/month ($1,990/year), future apps included
 
 PathGuard is free, forever. Billing is on [apitory.com](https://apitory.com); the Marketplace listing is the free front door.
 
